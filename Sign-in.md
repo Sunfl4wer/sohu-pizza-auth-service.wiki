@@ -20,12 +20,12 @@
     "code": 200,
     "data": {
         "id": "5eb53755c9cb6804f57f9045",
-        "firstName": "Son",
-        "lastName": "Nguyen Thai",
-        "username": "0389875270",
-        "email": "sunfl4wer@gmail.com",
-        "address": "68/54 Đồng Nai, phường 13, quận 10, TP HCM",
-        "birthDate": "1997-07-24",
+        "firstName": "No",
+        "lastName": "Name",
+        "username": "090999777",
+        "email": "sun@gmail.com",
+        "address": "1 Dong Nai",
+        "birthDate": "1990-03-12",
         "roles": [],
         "accessToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIwMzg5ODc1MjcwIiwiaWF0IjoxNTg5MTc4MzUyLCJleHAiOjE1ODkxODY5OTJ9.8VWgWmT9u6XoKjhosmchzMllb5JhUbE1C9-Hzmh1aryO98PukqZQceqrXC6JFeHNfBc_sCDeaRnwj-zq8Bwy_Q",
         "tokenType": "Bearer"
